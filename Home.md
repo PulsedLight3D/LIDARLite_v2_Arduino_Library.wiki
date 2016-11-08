@@ -5,7 +5,7 @@ LIDARLite has been bought by Garmin. Therefore, this library in no more maintain
 
 Alternatives Arduino: 
 * [Garmin-LidarLitev3](https://github.com/garmin/LIDARLite_v3_Arduino_Library) : **Ditance**, **Signal Power**, **Velocity**, **PWM**, **offset**, **configuration**
-* [**LidarEnhanced**](https://github.com/AlexisTM/LIDAREnhanced) : **Ditance**, **Signal Power**, **Dynamic reset**, **offset**, **configuration**, **Async reads**, **higher acquisition frequency**, **robust**, **Add/remove lasers**
+* [**LidarEnhanced**](https://github.com/AlexisTM/LIDAREnhanced) : **Ditance**, **Signal Power**, **Dynamic reset**, **offset**, **configuration**, **Async reads**, **higher acquisition frequency**, **robust**, **easily Add/remove lasers**
 * [nsamala/lidarlite](https://github.com/nsamala/lidarlite/) : **Distance**, **Velocity**, **offset**, **mean**
 
 Alternatives ARM (Pi, Ordroi):
